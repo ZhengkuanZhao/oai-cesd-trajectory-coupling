@@ -1,0 +1,9 @@
+interpersonal_F0 =~ l_i15*i15_t0 + l_i19*i19_t0
+interpersonal_F1 =~ l_i15*i15_t1 + l_i19*i19_t1
+interpersonal_F2 =~ l_i15*i15_t2 + l_i19*i19_t2
+interpersonal_F3 =~ l_i15*i15_t3 + l_i19*i19_t3
+interpersonal_F4 =~ l_i15*i15_t4 + l_i19*i19_t4
+interpersonal_F5 =~ l_i15*i15_t5 + l_i19*i19_t5
+interpersonal_F6 =~ l_i15*i15_t6 + l_i19*i19_t6
+interpersonal_F7 =~ l_i15*i15_t7 + l_i19*i19_t7
+interpersonal_F8 =~ l_i15*i15_t8 + l_i19*i19_t8

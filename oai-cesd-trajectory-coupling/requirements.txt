@@ -1,0 +1,13 @@
+# Python dependencies — OAI depressive-symptom trajectory ANALYSIS (analysis only)
+# Python >= 3.10
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+# Confirmatory analyses (separate steps; install as needed):
+#   semopy>=2.3                 # sem/run_formal_sem_upgrade.py (latent RI-CLPM + ML CFA)
+#   statsmodels>=0.14           # wlsmv_tvc/build_tvc_lavaan_inputs.py (TVC regressions)
+# External (non-pip):
+#   R >= 4.2 with lavaan        # wlsmv_tvc/run_lavaan_wlsmv_invariance.R (ordinal WLSMV)
+# NOTE: this repository contains analysis code only; figure/table/manuscript
+#       generation is intentionally NOT included.

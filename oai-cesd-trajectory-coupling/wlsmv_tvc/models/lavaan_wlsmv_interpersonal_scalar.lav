@@ -1,0 +1,36 @@
+interpersonal_F0 =~ l_i15*i15_t0 + l_i19*i19_t0
+interpersonal_F1 =~ l_i15*i15_t1 + l_i19*i19_t1
+interpersonal_F2 =~ l_i15*i15_t2 + l_i19*i19_t2
+interpersonal_F3 =~ l_i15*i15_t3 + l_i19*i19_t3
+interpersonal_F4 =~ l_i15*i15_t4 + l_i19*i19_t4
+interpersonal_F5 =~ l_i15*i15_t5 + l_i19*i19_t5
+interpersonal_F6 =~ l_i15*i15_t6 + l_i19*i19_t6
+interpersonal_F7 =~ l_i15*i15_t7 + l_i19*i19_t7
+interpersonal_F8 =~ l_i15*i15_t8 + l_i19*i19_t8
+i15_t0 | thr_i15_1*t1 + thr_i15_2*t2 + thr_i15_3*t3
+i15_t1 | thr_i15_1*t1 + thr_i15_2*t2 + thr_i15_3*t3
+i15_t2 | thr_i15_1*t1 + thr_i15_2*t2 + thr_i15_3*t3
+i15_t3 | thr_i15_1*t1 + thr_i15_2*t2 + thr_i15_3*t3
+i15_t4 | thr_i15_1*t1 + thr_i15_2*t2 + thr_i15_3*t3
+i15_t5 | thr_i15_1*t1 + thr_i15_2*t2 + thr_i15_3*t3
+i15_t6 | thr_i15_1*t1 + thr_i15_2*t2 + thr_i15_3*t3
+i15_t7 | thr_i15_1*t1 + thr_i15_2*t2 + thr_i15_3*t3
+i15_t8 | thr_i15_1*t1 + thr_i15_2*t2 + thr_i15_3*t3
+i19_t0 | thr_i19_1*t1 + thr_i19_2*t2 + thr_i19_3*t3
+i19_t1 | thr_i19_1*t1 + thr_i19_2*t2 + thr_i19_3*t3
+i19_t2 | thr_i19_1*t1 + thr_i19_2*t2 + thr_i19_3*t3
+i19_t3 | thr_i19_1*t1 + thr_i19_2*t2 + thr_i19_3*t3
+i19_t4 | thr_i19_1*t1 + thr_i19_2*t2 + thr_i19_3*t3
+i19_t5 | thr_i19_1*t1 + thr_i19_2*t2 + thr_i19_3*t3
+i19_t6 | thr_i19_1*t1 + thr_i19_2*t2 + thr_i19_3*t3
+i19_t7 | thr_i19_1*t1 + thr_i19_2*t2 + thr_i19_3*t3
+i19_t8 | thr_i19_1*t1 + thr_i19_2*t2 + thr_i19_3*t3
+interpersonal_F0 ~ 0*1
+interpersonal_F1 ~ 1
+interpersonal_F2 ~ 1
+interpersonal_F3 ~ 1
+interpersonal_F4 ~ 1
+interpersonal_F5 ~ 1
+interpersonal_F6 ~ 1
+interpersonal_F7 ~ 1
+interpersonal_F8 ~ 1

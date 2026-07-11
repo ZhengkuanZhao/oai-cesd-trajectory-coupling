@@ -1,0 +1,9 @@
+depressed_affect_F0 =~ i01_t0 + i03_t0 + i06_t0 + i09_t0 + i10_t0 + i14_t0 + i17_t0 + i18_t0
+depressed_affect_F1 =~ i01_t1 + i03_t1 + i06_t1 + i09_t1 + i10_t1 + i14_t1 + i17_t1 + i18_t1
+depressed_affect_F2 =~ i01_t2 + i03_t2 + i06_t2 + i09_t2 + i10_t2 + i14_t2 + i17_t2 + i18_t2
+depressed_affect_F3 =~ i01_t3 + i03_t3 + i06_t3 + i09_t3 + i10_t3 + i14_t3 + i17_t3 + i18_t3
+depressed_affect_F4 =~ i01_t4 + i03_t4 + i06_t4 + i09_t4 + i10_t4 + i14_t4 + i17_t4 + i18_t4
+depressed_affect_F5 =~ i01_t5 + i03_t5 + i06_t5 + i09_t5 + i10_t5 + i14_t5 + i17_t5 + i18_t5
+depressed_affect_F6 =~ i01_t6 + i03_t6 + i06_t6 + i09_t6 + i10_t6 + i14_t6 + i17_t6 + i18_t6
+depressed_affect_F7 =~ i01_t7 + i03_t7 + i06_t7 + i09_t7 + i10_t7 + i14_t7 + i17_t7 + i18_t7
+depressed_affect_F8 =~ i01_t8 + i03_t8 + i06_t8 + i09_t8 + i10_t8 + i14_t8 + i17_t8 + i18_t8

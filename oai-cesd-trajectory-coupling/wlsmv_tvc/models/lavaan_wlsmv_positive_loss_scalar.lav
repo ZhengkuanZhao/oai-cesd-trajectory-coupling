@@ -1,0 +1,54 @@
+positive_loss_F0 =~ l_i04*i04_t0 + l_i08*i08_t0 + l_i12*i12_t0 + l_i16*i16_t0
+positive_loss_F1 =~ l_i04*i04_t1 + l_i08*i08_t1 + l_i12*i12_t1 + l_i16*i16_t1
+positive_loss_F2 =~ l_i04*i04_t2 + l_i08*i08_t2 + l_i12*i12_t2 + l_i16*i16_t2
+positive_loss_F3 =~ l_i04*i04_t3 + l_i08*i08_t3 + l_i12*i12_t3 + l_i16*i16_t3
+positive_loss_F4 =~ l_i04*i04_t4 + l_i08*i08_t4 + l_i12*i12_t4 + l_i16*i16_t4
+positive_loss_F5 =~ l_i04*i04_t5 + l_i08*i08_t5 + l_i12*i12_t5 + l_i16*i16_t5
+positive_loss_F6 =~ l_i04*i04_t6 + l_i08*i08_t6 + l_i12*i12_t6 + l_i16*i16_t6
+positive_loss_F7 =~ l_i04*i04_t7 + l_i08*i08_t7 + l_i12*i12_t7 + l_i16*i16_t7
+positive_loss_F8 =~ l_i04*i04_t8 + l_i08*i08_t8 + l_i12*i12_t8 + l_i16*i16_t8
+i04_t0 | thr_i04_1*t1 + thr_i04_2*t2 + thr_i04_3*t3
+i04_t1 | thr_i04_1*t1 + thr_i04_2*t2 + thr_i04_3*t3
+i04_t2 | thr_i04_1*t1 + thr_i04_2*t2 + thr_i04_3*t3
+i04_t3 | thr_i04_1*t1 + thr_i04_2*t2 + thr_i04_3*t3
+i04_t4 | thr_i04_1*t1 + thr_i04_2*t2 + thr_i04_3*t3
+i04_t5 | thr_i04_1*t1 + thr_i04_2*t2 + thr_i04_3*t3
+i04_t6 | thr_i04_1*t1 + thr_i04_2*t2 + thr_i04_3*t3
+i04_t7 | thr_i04_1*t1 + thr_i04_2*t2 + thr_i04_3*t3
+i04_t8 | thr_i04_1*t1 + thr_i04_2*t2 + thr_i04_3*t3
+i08_t0 | thr_i08_1*t1 + thr_i08_2*t2 + thr_i08_3*t3
+i08_t1 | thr_i08_1*t1 + thr_i08_2*t2 + thr_i08_3*t3
+i08_t2 | thr_i08_1*t1 + thr_i08_2*t2 + thr_i08_3*t3
+i08_t3 | thr_i08_1*t1 + thr_i08_2*t2 + thr_i08_3*t3
+i08_t4 | thr_i08_1*t1 + thr_i08_2*t2 + thr_i08_3*t3
+i08_t5 | thr_i08_1*t1 + thr_i08_2*t2 + thr_i08_3*t3
+i08_t6 | thr_i08_1*t1 + thr_i08_2*t2 + thr_i08_3*t3
+i08_t7 | thr_i08_1*t1 + thr_i08_2*t2 + thr_i08_3*t3
+i08_t8 | thr_i08_1*t1 + thr_i08_2*t2 + thr_i08_3*t3
+i12_t0 | thr_i12_1*t1 + thr_i12_2*t2 + thr_i12_3*t3
+i12_t1 | thr_i12_1*t1 + thr_i12_2*t2 + thr_i12_3*t3
+i12_t2 | thr_i12_1*t1 + thr_i12_2*t2 + thr_i12_3*t3
+i12_t3 | thr_i12_1*t1 + thr_i12_2*t2 + thr_i12_3*t3
+i12_t4 | thr_i12_1*t1 + thr_i12_2*t2 + thr_i12_3*t3
+i12_t5 | thr_i12_1*t1 + thr_i12_2*t2 + thr_i12_3*t3
+i12_t6 | thr_i12_1*t1 + thr_i12_2*t2 + thr_i12_3*t3
+i12_t7 | thr_i12_1*t1 + thr_i12_2*t2 + thr_i12_3*t3
+i12_t8 | thr_i12_1*t1 + thr_i12_2*t2 + thr_i12_3*t3
+i16_t0 | thr_i16_1*t1 + thr_i16_2*t2 + thr_i16_3*t3
+i16_t1 | thr_i16_1*t1 + thr_i16_2*t2 + thr_i16_3*t3
+i16_t2 | thr_i16_1*t1 + thr_i16_2*t2 + thr_i16_3*t3
+i16_t3 | thr_i16_1*t1 + thr_i16_2*t2 + thr_i16_3*t3
+i16_t4 | thr_i16_1*t1 + thr_i16_2*t2 + thr_i16_3*t3
+i16_t5 | thr_i16_1*t1 + thr_i16_2*t2 + thr_i16_3*t3
+i16_t6 | thr_i16_1*t1 + thr_i16_2*t2 + thr_i16_3*t3
+i16_t7 | thr_i16_1*t1 + thr_i16_2*t2 + thr_i16_3*t3
+i16_t8 | thr_i16_1*t1 + thr_i16_2*t2 + thr_i16_3*t3
+positive_loss_F0 ~ 0*1
+positive_loss_F1 ~ 1
+positive_loss_F2 ~ 1
+positive_loss_F3 ~ 1
+positive_loss_F4 ~ 1
+positive_loss_F5 ~ 1
+positive_loss_F6 ~ 1
+positive_loss_F7 ~ 1
+positive_loss_F8 ~ 1

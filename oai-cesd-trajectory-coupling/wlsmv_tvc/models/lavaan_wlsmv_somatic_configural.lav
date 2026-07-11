@@ -1,0 +1,9 @@
+somatic_F0 =~ i02_t0 + i05_t0 + i07_t0 + i11_t0 + i13_t0 + i20_t0
+somatic_F1 =~ i02_t1 + i05_t1 + i07_t1 + i11_t1 + i13_t1 + i20_t1
+somatic_F2 =~ i02_t2 + i05_t2 + i07_t2 + i11_t2 + i13_t2 + i20_t2
+somatic_F3 =~ i02_t3 + i05_t3 + i07_t3 + i11_t3 + i13_t3 + i20_t3
+somatic_F4 =~ i02_t4 + i05_t4 + i07_t4 + i11_t4 + i13_t4 + i20_t4
+somatic_F5 =~ i02_t5 + i05_t5 + i07_t5 + i11_t5 + i13_t5 + i20_t5
+somatic_F6 =~ i02_t6 + i05_t6 + i07_t6 + i11_t6 + i13_t6 + i20_t6
+somatic_F7 =~ i02_t7 + i05_t7 + i07_t7 + i11_t7 + i13_t7 + i20_t7
+somatic_F8 =~ i02_t8 + i05_t8 + i07_t8 + i11_t8 + i13_t8 + i20_t8

@@ -1,0 +1,90 @@
+depressed_affect_F0 =~ l_i01*i01_t0 + l_i03*i03_t0 + l_i06*i06_t0 + l_i09*i09_t0 + l_i10*i10_t0 + l_i14*i14_t0 + l_i17*i17_t0 + l_i18*i18_t0
+depressed_affect_F1 =~ l_i01*i01_t1 + l_i03*i03_t1 + l_i06*i06_t1 + l_i09*i09_t1 + l_i10*i10_t1 + l_i14*i14_t1 + l_i17*i17_t1 + l_i18*i18_t1
+depressed_affect_F2 =~ l_i01*i01_t2 + l_i03*i03_t2 + l_i06*i06_t2 + l_i09*i09_t2 + l_i10*i10_t2 + l_i14*i14_t2 + l_i17*i17_t2 + l_i18*i18_t2
+depressed_affect_F3 =~ l_i01*i01_t3 + l_i03*i03_t3 + l_i06*i06_t3 + l_i09*i09_t3 + l_i10*i10_t3 + l_i14*i14_t3 + l_i17*i17_t3 + l_i18*i18_t3
+depressed_affect_F4 =~ l_i01*i01_t4 + l_i03*i03_t4 + l_i06*i06_t4 + l_i09*i09_t4 + l_i10*i10_t4 + l_i14*i14_t4 + l_i17*i17_t4 + l_i18*i18_t4
+depressed_affect_F5 =~ l_i01*i01_t5 + l_i03*i03_t5 + l_i06*i06_t5 + l_i09*i09_t5 + l_i10*i10_t5 + l_i14*i14_t5 + l_i17*i17_t5 + l_i18*i18_t5
+depressed_affect_F6 =~ l_i01*i01_t6 + l_i03*i03_t6 + l_i06*i06_t6 + l_i09*i09_t6 + l_i10*i10_t6 + l_i14*i14_t6 + l_i17*i17_t6 + l_i18*i18_t6
+depressed_affect_F7 =~ l_i01*i01_t7 + l_i03*i03_t7 + l_i06*i06_t7 + l_i09*i09_t7 + l_i10*i10_t7 + l_i14*i14_t7 + l_i17*i17_t7 + l_i18*i18_t7
+depressed_affect_F8 =~ l_i01*i01_t8 + l_i03*i03_t8 + l_i06*i06_t8 + l_i09*i09_t8 + l_i10*i10_t8 + l_i14*i14_t8 + l_i17*i17_t8 + l_i18*i18_t8
+i01_t0 | thr_i01_1*t1 + thr_i01_2*t2 + thr_i01_3*t3
+i01_t1 | thr_i01_1*t1 + thr_i01_2*t2 + thr_i01_3*t3
+i01_t2 | thr_i01_1*t1 + thr_i01_2*t2 + thr_i01_3*t3
+i01_t3 | thr_i01_1*t1 + thr_i01_2*t2 + thr_i01_3*t3
+i01_t4 | thr_i01_1*t1 + thr_i01_2*t2 + thr_i01_3*t3
+i01_t5 | thr_i01_1*t1 + thr_i01_2*t2 + thr_i01_3*t3
+i01_t6 | thr_i01_1*t1 + thr_i01_2*t2 + thr_i01_3*t3
+i01_t7 | thr_i01_1*t1 + thr_i01_2*t2 + thr_i01_3*t3
+i01_t8 | thr_i01_1*t1 + thr_i01_2*t2 + thr_i01_3*t3
+i03_t0 | thr_i03_1*t1 + thr_i03_2*t2 + thr_i03_3*t3
+i03_t1 | thr_i03_1*t1 + thr_i03_2*t2 + thr_i03_3*t3
+i03_t2 | thr_i03_1*t1 + thr_i03_2*t2 + thr_i03_3*t3
+i03_t3 | thr_i03_1*t1 + thr_i03_2*t2 + thr_i03_3*t3
+i03_t4 | thr_i03_1*t1 + thr_i03_2*t2 + thr_i03_3*t3
+i03_t5 | thr_i03_1*t1 + thr_i03_2*t2 + thr_i03_3*t3
+i03_t6 | thr_i03_1*t1 + thr_i03_2*t2 + thr_i03_3*t3
+i03_t7 | thr_i03_1*t1 + thr_i03_2*t2 + thr_i03_3*t3
+i03_t8 | thr_i03_1*t1 + thr_i03_2*t2 + thr_i03_3*t3
+i06_t0 | thr_i06_1*t1 + thr_i06_2*t2 + thr_i06_3*t3
+i06_t1 | thr_i06_1*t1 + thr_i06_2*t2 + thr_i06_3*t3
+i06_t2 | thr_i06_1*t1 + thr_i06_2*t2 + thr_i06_3*t3
+i06_t3 | thr_i06_1*t1 + thr_i06_2*t2 + thr_i06_3*t3
+i06_t4 | thr_i06_1*t1 + thr_i06_2*t2 + thr_i06_3*t3
+i06_t5 | thr_i06_1*t1 + thr_i06_2*t2 + thr_i06_3*t3
+i06_t6 | thr_i06_1*t1 + thr_i06_2*t2 + thr_i06_3*t3
+i06_t7 | thr_i06_1*t1 + thr_i06_2*t2 + thr_i06_3*t3
+i06_t8 | thr_i06_1*t1 + thr_i06_2*t2 + thr_i06_3*t3
+i09_t0 | thr_i09_1*t1 + thr_i09_2*t2 + thr_i09_3*t3
+i09_t1 | thr_i09_1*t1 + thr_i09_2*t2 + thr_i09_3*t3
+i09_t2 | thr_i09_1*t1 + thr_i09_2*t2 + thr_i09_3*t3
+i09_t3 | thr_i09_1*t1 + thr_i09_2*t2 + thr_i09_3*t3
+i09_t4 | thr_i09_1*t1 + thr_i09_2*t2 + thr_i09_3*t3
+i09_t5 | thr_i09_1*t1 + thr_i09_2*t2 + thr_i09_3*t3
+i09_t6 | thr_i09_1*t1 + thr_i09_2*t2 + thr_i09_3*t3
+i09_t7 | thr_i09_1*t1 + thr_i09_2*t2 + thr_i09_3*t3
+i09_t8 | thr_i09_1*t1 + thr_i09_2*t2 + thr_i09_3*t3
+i10_t0 | thr_i10_1*t1 + thr_i10_2*t2 + thr_i10_3*t3
+i10_t1 | thr_i10_1*t1 + thr_i10_2*t2 + thr_i10_3*t3
+i10_t2 | thr_i10_1*t1 + thr_i10_2*t2 + thr_i10_3*t3
+i10_t3 | thr_i10_1*t1 + thr_i10_2*t2 + thr_i10_3*t3
+i10_t4 | thr_i10_1*t1 + thr_i10_2*t2 + thr_i10_3*t3
+i10_t5 | thr_i10_1*t1 + thr_i10_2*t2 + thr_i10_3*t3
+i10_t6 | thr_i10_1*t1 + thr_i10_2*t2 + thr_i10_3*t3
+i10_t7 | thr_i10_1*t1 + thr_i10_2*t2 + thr_i10_3*t3
+i10_t8 | thr_i10_1*t1 + thr_i10_2*t2 + thr_i10_3*t3
+i14_t0 | thr_i14_1*t1 + thr_i14_2*t2 + thr_i14_3*t3
+i14_t1 | thr_i14_1*t1 + thr_i14_2*t2 + thr_i14_3*t3
+i14_t2 | thr_i14_1*t1 + thr_i14_2*t2 + thr_i14_3*t3
+i14_t3 | thr_i14_1*t1 + thr_i14_2*t2 + thr_i14_3*t3
+i14_t4 | thr_i14_1*t1 + thr_i14_2*t2 + thr_i14_3*t3
+i14_t5 | thr_i14_1*t1 + thr_i14_2*t2 + thr_i14_3*t3
+i14_t6 | thr_i14_1*t1 + thr_i14_2*t2 + thr_i14_3*t3
+i14_t7 | thr_i14_1*t1 + thr_i14_2*t2 + thr_i14_3*t3
+i14_t8 | thr_i14_1*t1 + thr_i14_2*t2 + thr_i14_3*t3
+i17_t0 | thr_i17_1*t1 + thr_i17_2*t2 + thr_i17_3*t3
+i17_t1 | thr_i17_1*t1 + thr_i17_2*t2 + thr_i17_3*t3
+i17_t2 | thr_i17_1*t1 + thr_i17_2*t2 + thr_i17_3*t3
+i17_t3 | thr_i17_1*t1 + thr_i17_2*t2 + thr_i17_3*t3
+i17_t4 | thr_i17_1*t1 + thr_i17_2*t2 + thr_i17_3*t3
+i17_t5 | thr_i17_1*t1 + thr_i17_2*t2 + thr_i17_3*t3
+i17_t6 | thr_i17_1*t1 + thr_i17_2*t2 + thr_i17_3*t3
+i17_t7 | thr_i17_1*t1 + thr_i17_2*t2 + thr_i17_3*t3
+i17_t8 | thr_i17_1*t1 + thr_i17_2*t2 + thr_i17_3*t3
+i18_t0 | thr_i18_1*t1 + thr_i18_2*t2 + thr_i18_3*t3
+i18_t1 | thr_i18_1*t1 + thr_i18_2*t2 + thr_i18_3*t3
+i18_t2 | thr_i18_1*t1 + thr_i18_2*t2 + thr_i18_3*t3
+i18_t3 | thr_i18_1*t1 + thr_i18_2*t2 + thr_i18_3*t3
+i18_t4 | thr_i18_1*t1 + thr_i18_2*t2 + thr_i18_3*t3
+i18_t5 | thr_i18_1*t1 + thr_i18_2*t2 + thr_i18_3*t3
+i18_t6 | thr_i18_1*t1 + thr_i18_2*t2 + thr_i18_3*t3
+i18_t7 | thr_i18_1*t1 + thr_i18_2*t2 + thr_i18_3*t3
+i18_t8 | thr_i18_1*t1 + thr_i18_2*t2 + thr_i18_3*t3
+depressed_affect_F0 ~ 0*1
+depressed_affect_F1 ~ 1
+depressed_affect_F2 ~ 1
+depressed_affect_F3 ~ 1
+depressed_affect_F4 ~ 1
+depressed_affect_F5 ~ 1
+depressed_affect_F6 ~ 1
+depressed_affect_F7 ~ 1
+depressed_affect_F8 ~ 1
