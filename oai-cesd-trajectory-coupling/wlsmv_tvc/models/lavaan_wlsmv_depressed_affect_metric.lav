@@ -1,9 +1,0 @@
-depressed_affect_F0 =~ l_i01*i01_t0 + l_i03*i03_t0 + l_i06*i06_t0 + l_i09*i09_t0 + l_i10*i10_t0 + l_i14*i14_t0 + l_i17*i17_t0 + l_i18*i18_t0
-depressed_affect_F1 =~ l_i01*i01_t1 + l_i03*i03_t1 + l_i06*i06_t1 + l_i09*i09_t1 + l_i10*i10_t1 + l_i14*i14_t1 + l_i17*i17_t1 + l_i18*i18_t1
-depressed_affect_F2 =~ l_i01*i01_t2 + l_i03*i03_t2 + l_i06*i06_t2 + l_i09*i09_t2 + l_i10*i10_t2 + l_i14*i14_t2 + l_i17*i17_t2 + l_i18*i18_t2
-depressed_affect_F3 =~ l_i01*i01_t3 + l_i03*i03_t3 + l_i06*i06_t3 + l_i09*i09_t3 + l_i10*i10_t3 + l_i14*i14_t3 + l_i17*i17_t3 + l_i18*i18_t3
-depressed_affect_F4 =~ l_i01*i01_t4 + l_i03*i03_t4 + l_i06*i06_t4 + l_i09*i09_t4 + l_i10*i10_t4 + l_i14*i14_t4 + l_i17*i17_t4 + l_i18*i18_t4
-depressed_affect_F5 =~ l_i01*i01_t5 + l_i03*i03_t5 + l_i06*i06_t5 + l_i09*i09_t5 + l_i10*i10_t5 + l_i14*i14_t5 + l_i17*i17_t5 + l_i18*i18_t5
-depressed_affect_F6 =~ l_i01*i01_t6 + l_i03*i03_t6 + l_i06*i06_t6 + l_i09*i09_t6 + l_i10*i10_t6 + l_i14*i14_t6 + l_i17*i17_t6 + l_i18*i18_t6
-depressed_affect_F7 =~ l_i01*i01_t7 + l_i03*i03_t7 + l_i06*i06_t7 + l_i09*i09_t7 + l_i10*i10_t7 + l_i14*i14_t7 + l_i17*i17_t7 + l_i18*i18_t7
-depressed_affect_F8 =~ l_i01*i01_t8 + l_i03*i03_t8 + l_i06*i06_t8 + l_i09*i09_t8 + l_i10*i10_t8 + l_i14*i14_t8 + l_i17*i17_t8 + l_i18*i18_t8

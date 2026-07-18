@@ -1,9 +1,0 @@
-interpersonal_F0 =~ i15_t0 + i19_t0
-interpersonal_F1 =~ i15_t1 + i19_t1
-interpersonal_F2 =~ i15_t2 + i19_t2
-interpersonal_F3 =~ i15_t3 + i19_t3
-interpersonal_F4 =~ i15_t4 + i19_t4
-interpersonal_F5 =~ i15_t5 + i19_t5
-interpersonal_F6 =~ i15_t6 + i19_t6
-interpersonal_F7 =~ i15_t7 + i19_t7
-interpersonal_F8 =~ i15_t8 + i19_t8
